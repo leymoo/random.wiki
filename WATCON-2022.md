@@ -13,3 +13,4 @@ Random talks, random topics. The more wat the better.
 
 ## Topics/people
 If you would like to present, add your name here (and if you already have a topic, add the topic)
+If your topic has a content warning or trigger warning, please note it as "CW" for now - we'll follow up once we have talk topics. 
